@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "title": "Design System: Vítor Hugo · Portfólio",
+  "extensions": {
+    "colorMeta": {
+      "signal": { "role": "primary", "displayName": "Signal Yellow", "canonical": "#f6c230", "tonalRamp": ["#2e2306", "#4d3b0b", "#7a5e12", "#a8821a", "#e0ab17", "#f6c230", "#ffd24d", "#fff0c2"] },
+      "signal-deep": { "role": "primary", "displayName": "Pressed Signal", "canonical": "#e0ab17", "tonalRamp": ["#2e2306", "#4d3b0b", "#7a5e12", "#a8821a", "#e0ab17", "#f6c230", "#ffd24d", "#fff0c2"] },
+      "signal-bright": { "role": "primary", "displayName": "Lit Signal", "canonical": "#ffd24d", "tonalRamp": ["#2e2306", "#4d3b0b", "#7a5e12", "#a8821a", "#e0ab17", "#f6c230", "#ffd24d", "#fff0c2"] },
+      "housing": { "role": "neutral", "displayName": "Matte Housing", "canonical": "#0b0b0c", "tonalRamp": ["#050506", "#0b0b0c", "#131417", "#1d1e22", "#27282d", "#8f8b80", "#b0ab9e", "#ece7da"] },
+      "panel": { "role": "neutral", "displayName": "Board Panel", "canonical": "#131417", "tonalRamp": ["#050506", "#0b0b0c", "#131417", "#1d1e22", "#27282d", "#8f8b80", "#b0ab9e", "#ece7da"] },
+      "panel-2": { "role": "neutral", "displayName": "Raised Panel", "canonical": "#17181b", "tonalRamp": ["#050506", "#0b0b0c", "#131417", "#1d1e22", "#27282d", "#8f8b80", "#b0ab9e", "#ece7da"] },
+      "edge": { "role": "neutral", "displayName": "Board Edge", "canonical": "#27282d", "tonalRamp": ["#050506", "#0b0b0c", "#131417", "#1d1e22", "#27282d", "#8f8b80", "#b0ab9e", "#ece7da"] },
+      "edge-soft": { "role": "neutral", "displayName": "Soft Edge", "canonical": "#1e1f23", "tonalRamp": ["#050506", "#0b0b0c", "#131417", "#1d1e22", "#27282d", "#8f8b80", "#b0ab9e", "#ece7da"] },
+      "flap-top": { "role": "neutral", "displayName": "Flap Top", "canonical": "#25262b", "tonalRamp": ["#050506", "#0b0b0c", "#131417", "#1d1e22", "#27282d", "#8f8b80", "#b0ab9e", "#ece7da"] },
+      "flap-bot": { "role": "neutral", "displayName": "Flap Bottom", "canonical": "#1d1e22", "tonalRamp": ["#050506", "#0b0b0c", "#131417", "#1d1e22", "#27282d", "#8f8b80", "#b0ab9e", "#ece7da"] },
+      "hinge": { "role": "neutral", "displayName": "Hinge", "canonical": "#050506", "tonalRamp": ["#050506", "#0b0b0c", "#131417", "#1d1e22", "#27282d", "#8f8b80", "#b0ab9e", "#ece7da"] },
+      "ink": { "role": "neutral", "displayName": "Warm Ink", "canonical": "#ece7da", "tonalRamp": ["#050506", "#0b0b0c", "#131417", "#1d1e22", "#27282d", "#8f8b80", "#b0ab9e", "#ece7da"] },
+      "ink-dim": { "role": "neutral", "displayName": "Dim Ink", "canonical": "#b0ab9e", "tonalRamp": ["#050506", "#0b0b0c", "#131417", "#1d1e22", "#27282d", "#8f8b80", "#b0ab9e", "#ece7da"] },
+      "ink-faint": { "role": "neutral", "displayName": "Faint Ink", "canonical": "#8f8b80", "tonalRamp": ["#050506", "#0b0b0c", "#131417", "#1d1e22", "#27282d", "#8f8b80", "#b0ab9e", "#ece7da"] },
+      "on-signal": { "role": "neutral", "displayName": "Plate Ink", "canonical": "#0b0b0c", "tonalRamp": ["#050506", "#0b0b0c", "#131417", "#1d1e22", "#27282d", "#8f8b80", "#b0ab9e", "#ece7da"] },
+      "on-signal-dim": { "role": "neutral", "displayName": "Plate Shadow Ink", "canonical": "#3d300a", "tonalRamp": ["#1a1404", "#2b2207", "#3d300a", "#5a4710", "#7a5e12", "#a8821a", "#e0ab17", "#f6c230"] },
+      "alarm": { "role": "neutral", "displayName": "Alarm", "canonical": "#8a1c0b", "tonalRamp": ["#2a0803", "#450d05", "#661408", "#8a1c0b", "#b0321c", "#d0563d", "#e8907c", "#f7d3ca"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The name row in hero flap cells." },
+      "headline": { "displayName": "Headline", "purpose": "The flagship project title." },
+      "section-flap": { "displayName": "Section flap", "purpose": "Section headings, always rendered as flap cells." },
+      "title": { "displayName": "Title", "purpose": "Secondary project titles and sub-headings." },
+      "row-title": { "displayName": "Row title", "purpose": "Main cell of a board row." },
+      "lede": { "displayName": "Lede", "purpose": "Opening sentence of a section." },
+      "body": { "displayName": "Body", "purpose": "Prose, max ~70ch." },
+      "small": { "displayName": "Small", "purpose": "Meta lines, subtitles, footer." },
+      "label": { "displayName": "Label", "purpose": "Uppercase tracked column headers and data keys." },
+      "status": { "displayName": "Status", "purpose": "Status words and status plates." },
+      "button": { "displayName": "Button", "purpose": "Button labels." },
+      "mono": { "displayName": "Mono", "purpose": "Inline code only." }
+    },
+    "shadows": [
+      { "name": "board-housing", "value": "0 1px 0 rgb(255 255 255 / 0.03) inset, 0 18px 40px -24px rgb(0 0 0 / 0.9)", "purpose": "Every board panel." },
+      { "name": "flap-cell", "value": "0 0.04em 0.08em rgb(0 0 0 / 0.6), inset 0 1px 0 rgb(255 255 255 / 0.04)", "purpose": "Each split-flap character cell." },
+      { "name": "screenshot-stage", "value": "0 30px 60px -30px rgb(0 0 0 / 0.95)", "purpose": "The flagship screenshot frame only." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Button nudge and image swap easing." },
+      { "name": "flap-step", "value": "55ms", "purpose": "Interval between alphabet steps in the flap spin; 18ms stagger per cell; runs once per heading." },
+      { "name": "flap-leaf", "value": "90ms ease-in", "purpose": "Falling top leaf on each flap tick." },
+      { "name": "state-fast", "value": "160ms", "purpose": "Color and background transitions on nav, rows, thumbs, fields." },
+      { "name": "button", "value": "180ms", "purpose": "Button color, border and 1px lift." },
+      { "name": "image-swap", "value": "240ms", "purpose": "Gallery image fade to 25% while swapping." },
+      { "name": "lamp-pulse", "value": "2.4s ease-in-out infinite", "purpose": "Live lamp dot opacity pulse." }
+    ],
+    "breakpoints": [
+      { "name": "rows-stack", "value": "640px" },
+      { "name": "data-strip", "value": "760px" },
+      { "name": "columns", "value": "860px" },
+      { "name": "gallery-bar", "value": "960px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Split-flap Heading",
+      "kind": "custom",
+      "refersTo": "section-flap",
+      "description": "Signature component: each character in its own two-tone cell split by a hinge line; spins once to land on the text.",
+      "html": "<span class=\"ds-flaps\"><span class=\"ds-word\"><span class=\"ds-cell\">S</span><span class=\"ds-cell\">O</span><span class=\"ds-cell\">B</span><span class=\"ds-cell\">R</span><span class=\"ds-cell\">E</span></span></span>",
+      "css": ".ds-flaps { display: inline-flex; gap: 0.14em 0.42em; font-family: var(--display); font-weight: 800; font-size: 2.2rem; line-height: 1; text-transform: uppercase; color: var(--ink); } .ds-word { display: inline-flex; gap: 0.08em; } .ds-cell { position: relative; display: inline-grid; place-items: center; width: 0.74em; height: 1.18em; background: linear-gradient(to bottom, var(--flap-top) 0 50%, var(--flap-bot) 50% 100%); border-radius: 0.07em; box-shadow: 0 0.04em 0.08em rgb(0 0 0 / 0.6), inset 0 1px 0 rgb(255 255 255 / 0.04); overflow: hidden; } .ds-cell::after { content: \"\"; position: absolute; left: 0; right: 0; top: calc(50% - 0.5px); height: 1px; background: var(--hinge); }"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The single primary action: a Signal Yellow plate.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Ver perfil no LinkedIn</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 3rem; padding: 0.7rem 1.25rem; border: 1px solid transparent; border-radius: var(--radius); font-family: var(--display); font-weight: 800; font-size: 1.2rem; letter-spacing: 0.05em; text-transform: uppercase; line-height: 1; cursor: pointer; transition: background-color 180ms var(--ease-out), border-color 180ms, transform 180ms var(--ease-out), color 180ms; } .ds-btn:hover { transform: translateY(-1px); } .ds-btn:active { transform: translateY(0); } .ds-btn:focus-visible { outline: 2px solid var(--signal); outline-offset: 3px; } .ds-btn-primary { background: var(--signal); color: var(--on-signal); border-color: var(--signal); } .ds-btn-primary:hover { background: #ffd24d; border-color: #ffd24d; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary actions on the dark housing.",
+      "html": "<button class=\"ds-btn-ghost\">GitHub</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; min-height: 3rem; padding: 0.7rem 1.25rem; background: transparent; color: var(--ink); border: 1px solid #4a4a50; border-radius: var(--radius); font-family: var(--display); font-weight: 800; font-size: 1.2rem; letter-spacing: 0.05em; text-transform: uppercase; line-height: 1; cursor: pointer; transition: background-color 180ms var(--ease-out), border-color 180ms, transform 180ms var(--ease-out); } .ds-btn-ghost:hover { border-color: var(--ink-dim); background: var(--panel-2); transform: translateY(-1px); } .ds-btn-ghost:focus-visible { outline: 2px solid var(--signal); outline-offset: 3px; }"
+    },
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Action on the yellow contact plate only.",
+      "html": "<div style=\"background:#f6c230;padding:16px\"><button class=\"ds-btn-ink\">Enviar mensagem</button></div>",
+      "css": ".ds-btn-ink { display: inline-flex; align-items: center; min-height: 3rem; padding: 0.7rem 1.25rem; background: var(--on-signal); color: var(--signal); border: 1px solid var(--on-signal); border-radius: var(--radius); font-family: var(--display); font-weight: 800; font-size: 1.2rem; letter-spacing: 0.05em; text-transform: uppercase; line-height: 1; cursor: pointer; transition: background-color 180ms var(--ease-out), transform 180ms var(--ease-out); } .ds-btn-ink:hover { background: #23242a; border-color: #23242a; transform: translateY(-1px); } .ds-btn-ink:focus-visible { outline: 2px solid var(--on-signal); outline-offset: 3px; }"
+    },
+    {
+      "name": "Status Plate",
+      "kind": "chip",
+      "refersTo": "status-plate",
+      "description": "Named state on a flap-faced plate; the live variant turns yellow with a pulsing lamp.",
+      "html": "<span class=\"ds-status ds-status-live\"><span class=\"ds-lamp\"></span>Atual</span> <span class=\"ds-status\">Concluído</span>",
+      "css": ".ds-status { display: inline-flex; align-items: center; padding: 0.3rem 0.6rem; border-radius: 3px; background: var(--flap-bot); border: 1px solid var(--edge); font-family: var(--display); font-weight: 800; font-size: 0.95rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-dim); } .ds-status-live { color: var(--signal); border-color: color-mix(in srgb, var(--signal) 45%, var(--edge)); } .ds-lamp { display: inline-block; width: 0.55em; height: 0.55em; border-radius: 50%; background: var(--signal); box-shadow: 0 0 0 2px color-mix(in srgb, var(--signal) 22%, transparent); margin-right: 0.45em; animation: ds-lamp 2.4s ease-in-out infinite; } @keyframes ds-lamp { 50% { opacity: 0.35; } }"
+    },
+    {
+      "name": "Board Row",
+      "kind": "card",
+      "refersTo": "row-title",
+      "description": "A departures row on a board panel: period, main cell, organisation, status.",
+      "html": "<div class=\"ds-board\"><div class=\"ds-row\"><span class=\"ds-when\">mar/2026 – atual</span><span class=\"ds-role\">Prompt Engineer</span><span class=\"ds-org\">Blips Ativos</span><span class=\"ds-when\" style=\"color:var(--signal)\">Atual</span></div><div class=\"ds-row\"><span class=\"ds-when\">jan/2026 – mar/2026</span><span class=\"ds-role\">Analista Sênior</span><span class=\"ds-org\">Blips Ativos</span><span class=\"ds-when\">Concluído</span></div></div>",
+      "css": ".ds-board { background: var(--panel); border: 1px solid var(--edge); border-radius: 6px; box-shadow: 0 1px 0 rgb(255 255 255 / 0.03) inset, 0 18px 40px -24px rgb(0 0 0 / 0.9); overflow: hidden; } .ds-row { display: grid; grid-template-columns: 11.5rem minmax(0, 1.6fr) minmax(0, 1fr) 8.5rem; gap: 1rem; align-items: center; padding: 1.05rem 1.25rem; transition: background-color 160ms; cursor: pointer; } .ds-row + .ds-row { border-top: 1px solid var(--edge-soft); } .ds-row:hover { background: var(--panel-2); } .ds-when { font-family: var(--display); font-weight: 700; font-size: 1.05rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-dim); font-variant-numeric: tabular-nums; } .ds-role { font-family: var(--display); font-weight: 800; font-size: 1.5rem; line-height: 1.05; text-transform: uppercase; color: var(--ink); } .ds-org { color: var(--ink-dim); font-family: var(--text); }"
+    },
+    {
+      "name": "Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Static tag for stacks and skills.",
+      "html": "<ul class=\"ds-chips\"><li>Electron</li><li>Model Context Protocol</li><li>n8n</li></ul>",
+      "css": ".ds-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; list-style: none; margin: 0; padding: 0; } .ds-chips li { padding: 0.3rem 0.65rem; border: 1px solid var(--edge); background: var(--panel-2); border-radius: 3px; font-family: var(--text); font-size: 0.92rem; color: var(--ink); line-height: 1.3; }"
+    },
+    {
+      "name": "Field on Yellow Plate",
+      "kind": "input",
+      "refersTo": "input-on-plate",
+      "description": "Contact field: dark well on the yellow plate with signage label.",
+      "html": "<div style=\"background:#f6c230;padding:16px\"><label class=\"ds-label\" for=\"ds-n\">Nome</label><input id=\"ds-n\" class=\"ds-input\" /></div>",
+      "css": ".ds-label { display: block; margin-bottom: 0.35rem; font-family: var(--display); font-weight: 800; font-size: 1rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--on-signal); } .ds-input { width: 100%; padding: 0.8rem 0.9rem; font: 400 1.0625rem/1.6 var(--text); color: var(--ink); background: #121316; border: 2px solid #121316; border-radius: var(--radius); caret-color: var(--signal); transition: border-color 160ms; } .ds-input:focus-visible { outline: none; border-color: var(--ink); box-shadow: 0 0 0 3px var(--on-signal); } .ds-input[aria-invalid=\"true\"] { border-color: #8a1c0b; box-shadow: 0 0 0 2px #8a1c0b; }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Topbar section links in signage type; the section in view lights yellow.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\">Sobre</a><a href=\"#\" aria-current=\"true\">Projetos</a><a href=\"#\">Contato</a></nav>",
+      "css": ".ds-nav { display: flex; gap: 0.25rem; } .ds-nav a { display: block; padding: 0.5rem 0.7rem; font-family: var(--display); font-weight: 700; font-size: 1.05rem; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; color: var(--ink-dim); border-radius: var(--radius); transition: color 160ms, background-color 160ms; } .ds-nav a:hover { color: var(--ink); background: var(--panel-2); } .ds-nav a[aria-current=\"true\"] { color: var(--signal); } .ds-nav a:focus-visible { outline: 2px solid var(--signal); outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Departures Board",
+    "overview": "The whole site is a split-flap departures board in a matte black housing. Identity, career and proof are posted as rows on that board: a name and a role in flap cells, a data strip of location and status, experience as departures with a period, a role, an operator and a status plate. The board is the system; everything else (prose, screenshots, diagrams) is mounted inside its housing or between its panels.\n\nDensity is that of a station board read from across a hall: big condensed letterforms, tracked uppercase column headers, thin edge rules between rows, and long runs of calm dark surface. Signal yellow, the yellow of the official photo, is the board's lamp. It lights only what is live right now and the one action that matters, and it floods exactly once, as the full-bleed contact plate.\n\nMotion is mechanical and singular: characters spin through the flap alphabet and land on the real text, once per heading, on load for the hero and on first entry for section heads. With reduced motion the text is simply fixed.",
+    "keyCharacteristics": [
+      "Matte black housing, charcoal flap cells split by a dark hinge line, off-white characters.",
+      "Signal yellow reserved for live state, the primary action and focus.",
+      "States are named words on plates (ATUAL, CONCLUÍDO, EM CURSO), never color alone.",
+      "Big Shoulders Display for everything the board prints; Atkinson Hyperlegible for everything a person reads at length.",
+      "Rows and columns with tracked uppercase headers; content lives in grids, not cards."
+    ],
+    "rules": [
+      { "name": "The Lamp Rule", "body": "Yellow means live: what is current now, the one primary action, or keyboard focus. A past role, a finished course or a decorative accent never gets yellow.", "section": "colors" },
+      { "name": "The One Plate Rule", "body": "Yellow floods a surface exactly once per page, as the full-bleed contact plate. Inside that plate the roles invert: housing black becomes ink, and ink buttons carry yellow text.", "section": "colors" },
+      { "name": "The Signage Rule", "body": "Big Shoulders is always uppercase and always the voice of the board: names, roles, headers, statuses, buttons. Prose sentences are never set in it; the only exception is a status line the board prints itself, such as the form result.", "section": "typography" },
+      { "name": "The Tabular Clock Rule", "body": "Dates, periods and the clock use tabular numerals so rows align like a timetable.", "section": "typography" },
+      { "name": "The Housing Rule", "body": "Shadows describe a physical board mounted in a dark hall: inset top-light plus a soft fall below. Never a blurred glow or a colored drop shadow; the live lamp's thin 2px halo ring is the one colored ring.", "section": "elevation" }
+    ],
+    "dos": [
+      "**Do** post content as board rows with a fixed period column and a named status, the way a departures board posts a flight.",
+      "**Do** keep Signal Yellow for what is live now, the single primary action and focus (The Lamp Rule).",
+      "**Do** write every state as an uppercase word (ATUAL, CONCLUÍDO, EM CURSO); a lamp dot may accompany it but never replaces it.",
+      "**Do** render section headings as flap cells, with a screen-reader copy and the spin played once; show fixed text under `prefers-reduced-motion`.",
+      "**Do** set prose in Atkinson Hyperlegible at 1.0625rem / 1.6 in Dim Ink, capped near 70ch.",
+      "**Do** use inline SVG icons that inherit `currentColor`."
+    ],
+    "donts": [
+      "**Don't** flood a second surface with yellow; the contact plate is the only full-bleed yellow (The One Plate Rule).",
+      "**Don't** set prose in Big Shoulders Display or use it in lowercase; only board-printed status lines may run as sentences.",
+      "**Don't** replay the flap spin on scroll-back or hover; it plays once per heading.",
+      "**Don't** let the photo float outside the board grid; it is a square cell in the hero row.",
+      "**Don't** use blurred glows or colored drop shadows; depth is housing inset plus a soft drop (The Housing Rule)."
+    ]
+  }
+}

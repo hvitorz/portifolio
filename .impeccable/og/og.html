@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>og</title>
+<style>
+@font-face { font-family: "BS"; font-weight: 400 900; src: url("../../public/fonts/big-shoulders-display-latin.woff2") format("woff2"); }
+@font-face { font-family: "AH"; src: url("../../public/fonts/atkinson-hyperlegible-400-latin.woff2") format("woff2"); }
+html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#0b0b0c;}
+.b{position:absolute;inset:36px;background:#131417;border:1px solid #27282d;border-radius:10px;padding:34px 40px;display:grid;grid-template-columns:250px 1fr;gap:36px;align-items:center}
+img{width:250px;height:250px;border-radius:6px;object-fit:cover;background:#f6c230}
+.f{display:flex;flex-wrap:wrap;gap:10px 26px;font:800 96px/1 "BS";text-transform:uppercase;color:#ece7da}
+.w{display:flex;gap:6px}
+.c{position:relative;display:grid;place-items:center;width:.74em;height:1.18em;background:linear-gradient(#25262b 0 50%,#1d1e22 50%);border-radius:.07em}
+.c::after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:#050506}
+.s .c{width:.38em}
+.y{font-size:33px;color:#f6c230;margin-top:22px;gap:8px 16px}
+.y .w{gap:3px}
+.m{grid-column:1/-1;display:flex;justify-content:space-between;border-top:1px solid #27282d;padding-top:22px;font:700 26px "BS";letter-spacing:.12em;text-transform:uppercase;color:#b0ab9e}
+.m b{color:#f6c230}
+</style></head><body>
+<div class="b">
+  <img src="../../public/img/vitor-640.jpg" alt="">
+  <div>
+    <div class="f" id="n">VÍTOR HUGO</div>
+    <div class="f y" id="r">AI TRAINER | PROMPT ENGINEER</div>
+  </div>
+  <div class="m"><span>Uberlândia / MG · Presencial ou híbrido</span><b>Agentes de IA · Prompt Engineering</b></div>
+</div>
+<script>
+for (const id of ['n','r']) { const el=document.getElementById(id); const t=el.textContent; el.textContent='';
+  for (const w of t.split(' ')) { const ws=document.createElement('span'); ws.className='w'+(w==='|'?' s':'');
+    for (const ch of w) { const c=document.createElement('span'); c.className='c'; c.textContent=ch; ws.append(c);} el.append(ws);} }
+</script>
+</body></html>
