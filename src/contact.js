@@ -2,6 +2,7 @@
 // RLS only allows INSERT for anon, so the insert must not chain .select().
 const URL_ = import.meta.env.VITE_SUPABASE_URL;
 const KEY = import.meta.env.VITE_SUPABASE_ANON_KEY;
+const W3F_KEY = import.meta.env.VITE_WEB3FORMS_KEY;
 const LINKEDIN = 'https://www.linkedin.com/in/hvitorz';
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
@@ -69,6 +70,23 @@ export function initContact() {
       }
       const { error } = await client.from('contatos').insert(data);
       if (error) throw error;
+      if (W3F_KEY) {
+        // E-mail notification; the message is already saved in Supabase, so a failure here is only logged.
+        fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({
+            access_key: W3F_KEY,
+            subject: `Portfólio: nova mensagem de ${data.nome}`,
+            from_name: 'Portfólio hvitorz.pages.dev',
+            replyto: data.email,
+            name: data.nome,
+            email: data.email,
+            message: data.mensagem,
+          }),
+        }).then((r) => r.json()).then((j) => { if (!j.success) console.error('[web3forms]', j); })
+          .catch((e) => console.error('[web3forms]', e));
+      }
       form.reset();
       say('Mensagem enviada. Obrigado, eu respondo em breve!', 'ok');
     } catch (err) {
